@@ -1,0 +1,909 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tushar Digital Studio | We Capture Memories</title>
+    <meta name="description"
+        content="Mumbai's premier photography and visual storytelling studio — crafting cinematic memories for couples, individuals, and brands since 2016.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="preloader.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <img src="img.jpg" alt="The Tushar Studio Logo" class="loader-logo">
+        </div>
+    </div> <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="img.jpg" alt="The Tushar Studio Logo" class="brand-logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Our Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="btn-primary nav-btn">Book a Shoot</a>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Canvas Animation -->
+    <section id="home" class="hero-section">
+        <div class="canvas-container">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-up">
+                <div class="badge">Mumbai, Maharashtra · Est. 2016</div>
+                <h1 class="hero-title">We Capture<br>Memories</h1>
+                <p class="hero-subtitle">Mumbai's Premier Photography & Visual Storytelling Studio</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Book Your Shoot</a>
+                    <a href="#portfolio" class="btn-secondary">View Portfolio</a>
+                </div>
+            </div>
+            <div class="scroll-indicator fade-in">
+                <span>Start Scrolling</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section section-padding">
+        <div class="container stats-grid">
+            <div class="stat-item fade-up">
+                <h2 class="stat-number" data-target="2500">0</h2>
+                <p class="stat-label">Happy Clients & Couples</p>
+            </div>
+            <div class="stat-item fade-up delay-1">
+                <h2 class="stat-number" data-target="42">0</h2>
+                <p class="stat-label">Years of Experience</p>
+            </div>
+            <div class="stat-item fade-up delay-2">
+                <h2 class="stat-number" data-target="1200">0</h2>
+                <p class="stat-label">Events Covered</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-up">
+                    <div class="img-wrapper">
+                        <img src="about.png.png" alt="About Tushar Studio" class="portfolio-image"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--border-radius);">
+                    </div>
+                </div>
+
+                <div class="about-content fade-up delay-1">
+                    <span class="subheading">The Artist Behind The Lens</span>
+                    <h2 class="heading mb-4">I'm Tushar — and I believe every moment deserves to be remembered
+                        beautifully</h2>
+                    <p class="mb-4">Born and raised in Mumbai, I've spent over 8 years chasing light, emotion, and the
+                        in-between moments that make life extraordinary. What began as a passion became a purpose — to
+                        give people a way to relive their most treasured moments, forever.</p>
+                    <p class="mb-5">From grand mandap ceremonies in Juhu to intimate pre-wedding shoots in the Western
+                        Ghats, I bring the same devotion to every frame: technical mastery, artistic vision, and genuine
+                        human connection.</p>
+
+                    <div class="pillars-grid">
+                        <div class="pillar">
+                            <h4>Authenticity</h4>
+                            <p>Real moments, not staged performances</p>
+                        </div>
+                        <div class="pillar">
+                            <h4>Artistry</h4>
+                            <p>Every frame composed with intention</p>
+                        </div>
+                        <div class="pillar">
+                            <h4>Emotion</h4>
+                            <p>Photographs that make you feel</p>
+                        </div>
+                        <div class="pillar">
+                            <h4>Excellence</h4>
+                            <p>Uncompromising in craft and service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="subheading">Our Services</span>
+                <h2 class="heading">What We Create Together</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Photography</h3>
+                    <span class="service-tag">Your Love Story</span>
+                    <p>Every emotion, every vow, every tear of joy — captured forever in frames that feel as alive as
+                        the moment itself.</p>
+                </div>
+
+                <div class="service-card fade-up delay-1">
+                    <div class="service-icon">🌅</div>
+                    <h3>Pre-Wedding Shoots</h3>
+                    <span class="service-tag">Before the I Do</span>
+                    <p>A story in itself — your love, your locations, your way. Editorial, cinematic, and completely
+                        you.</p>
+                </div>
+
+                <div class="service-card fade-up delay-2">
+                    <div class="service-icon">✨</div>
+                    <h3>Personal Shoots</h3>
+                    <span class="service-tag">You, Beautifully Told</span>
+                    <p>Portfolio portraits to Instagram content — crafted to show the world exactly who you are at your
+                        finest.</p>
+                </div>
+
+                <div class="service-card fade-up">
+                    <div class="service-icon">🎉</div>
+                    <h3>Event Photography</h3>
+                    <span class="service-tag">Celebrations Worth Reliving</span>
+                    <p>Birthdays, corporate events, launches — every celebration deserves to be remembered in its full
+                        glory.</p>
+                </div>
+
+                <div class="service-card fade-up delay-1">
+                    <div class="service-icon">🏨</div>
+                    <h3>Brand & Hotel Shoots</h3>
+                    <span class="service-tag">Visual Stories That Sell</span>
+                    <p>Hotels, restaurants, lifestyle brands — we craft the visual narrative that makes people choose
+                        you.</p>
+                </div>
+
+                <div class="service-card fade-up delay-2">
+                    <div class="service-icon">🎬</div>
+                    <h3>Reels & Short Content</h3>
+                    <span class="service-tag">Stories That Stop The Scroll</span>
+                    <p>Cinematic reels, brand films and short-form content engineered to captivate your audience
+                        instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="subheading">Client Stories</span>
+                <h2 class="heading">What They Say</h2>
+            </div>
+
+            <div class="testimonials-slider fade-up delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Tushar didn't just photograph our wedding — he captured the feeling of the entire
+                        day. Every time we look at these photos, we relive it completely."</p>
+                    <div class="client-info">
+                        <h4>Priya & Arjun Mehta</h4>
+                        <span>Wedding · Bandra, Mumbai</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Our pre-wedding shoot in Lonavala was magical. Tushar has an eye for moments that
+                        feel completely natural and utterly cinematic at the same time."</p>
+                    <div class="client-info">
+                        <h4>Sneha & Rahul Kapoor</h4>
+                        <span>Pre-Wedding · Lonavala</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"The brand shoot for our restaurant exceeded every expectation. The images drove a
+                        40% increase in our Instagram inquiries. Absolutely worth every rupee."</p>
+                    <div class="client-info">
+                        <h4>Chef Rohan Desai</h4>
+                        <span>Brand Photography · Juhu, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Process Section -->
+    <section class="process-section section-padding bg-darker">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <span class="subheading">Work With Me</span>
+                <h2 class="heading">The Process</h2>
+            </div>
+
+            <div class="process-steps">
+                <div class="step fade-up">
+                    <div class="step-number">01</div>
+                    <h3>Enquire & Connect</h3>
+                    <p>Reach out via form or WhatsApp. We'll schedule a call to understand your vision, date, and
+                        expectations.</p>
+                </div>
+                <div class="step fade-up delay-1">
+                    <div class="step-number">02</div>
+                    <h3>Plan Your Vision</h3>
+                    <p>Together we'll plan locations, mood boards, timelines, and every detail that makes your shoot
+                        uniquely yours.</p>
+                </div>
+                <div class="step fade-up delay-2">
+                    <div class="step-number">03</div>
+                    <h3>The Shoot Day</h3>
+                    <p>We show up fully prepared and present — creating art while you simply live in the moment.</p>
+                </div>
+                <div class="step fade-up delay-3">
+                    <div class="step-number">04</div>
+                    <h3>Relive & Share</h3>
+                    <p>Beautifully edited photos delivered in a private gallery. Memories you'll share with generations
+                        to come.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header fade-up d-flex align-center justify-between">
+                <div>
+                    <span class="subheading">Captured Moments</span>
+                    <h2 class="heading">Selected Portfolio</h2>
+                </div>
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="weddings">Weddings</button>
+                    <button class="filter-btn" data-filter="portraits">Portrait Photography</button>
+                    <button class="filter-btn" data-filter="kids">Kids Photography</button>
+                    <button class="filter-btn" data-filter="maternity">Maternity Photography</button>
+                </div>
+            </div>
+
+            <div class="portfolio-grid fade-up delay-1">
+                <div class="portfolio-item tall" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193201.png" alt="Wedding Photo 1"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Intimate Vows</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193214.png" alt="Wedding Photo 2"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Royal Heritage Wedding</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193222.png" alt="Wedding Photo 3"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Bridal Portrait</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193248.png" alt="Wedding Photo 4"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>The Baraat</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193329.png" alt="Wedding Photo 5"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>First Look</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193446.png" alt="Wedding Photo 6"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Haldi Ceremony</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193457.png" alt="Wedding Photo 7"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Groom's Details</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193520.png" alt="Wedding Photo 8"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Reception Gala</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193835.png" alt="Wedding Photo 9"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Mehendi Art</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="weddings">
+                    <img src="Wedding%20photos/Screenshot%202026-03-08%20193844.png" alt="Wedding Photo 10"
+                        class="img-placeholder" loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Vidaai</h4>
+                            <span>Weddings</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portraits -->
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194148.png" alt="Portrait 1" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Classic Profile</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194202.png" alt="Portrait 2" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Golden Hour</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194218.png" alt="Portrait 3" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>City Lights</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194230.png" alt="Portrait 4" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Studio Session</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194249.png" alt="Portrait 5" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Fashion Editorial</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194306.png" alt="Portrait 6" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Creative Lighting</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194323.png" alt="Portrait 7" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Urban Backdrop</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194338.png" alt="Portrait 8" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Monochrome</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194349.png" alt="Portrait 9" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Authentic Smile</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194409.png" alt="Portrait 10" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Candid Moment</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194422.png" alt="Portrait 11" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Soft Focus</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194526.png" alt="Portrait 12" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Shadow Play</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194547.png" alt="Portrait 13" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Outdoor Session</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194558.png" alt="Portrait 14" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Natural Light</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portraits">
+                    <img src="Potraits/Screenshot%202026-03-08%20194622.png" alt="Portrait 15" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Fine Art Profile</h4>
+                            <span>Portrait Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Kids -->
+                <div class="portfolio-item wide" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195033.png" alt="Kid 1" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Innocence</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195044.png" alt="Kid 2" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Playtime</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195110.png" alt="Kid 3" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Birthday Joy</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195127.png" alt="Kid 4" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Childhood Magic</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195141.png" alt="Kid 5" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Newborn Wonder</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195159.png" alt="Kid 6" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>First Steps</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195218.png" alt="Kid 7" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Sibling Love</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195229.png" alt="Kid 8" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Messy Faces</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195249.png" alt="Kid 9" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Quiet Moment</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195313.png" alt="Kid 10" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Outdoor Adventure</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="kids">
+                    <img src="Child/Screenshot%202026-03-08%20195321.png" alt="Kid 11" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Family Hug</h4>
+                            <span>Kids Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Maternity -->
+                <div class="portfolio-item" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201416.png" alt="Maternity 1" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Waiting for You</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201424.png" alt="Maternity 2" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Glowing Mother</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201446.png" alt="Maternity 3" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Parents to Be</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201505.png" alt="Maternity 4" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>New Beginnings</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201520.png" alt="Maternity 5" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Bump Silhouette</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item tall" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201544.png" alt="Maternity 6" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Journey of Love</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item wide" data-category="maternity">
+                    <img src="maternity/Screenshot%202026-03-08%20201655.png" alt="Maternity 7" class="img-placeholder"
+                        loading="lazy" style="object-fit: cover; opacity: 1;">
+                    <div class="item-overlay">
+                        <div class="item-info">
+                            <h4>Precious Anticipation</h4>
+                            <span>Maternity Photography</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 fade-up">
+                <a href="#contact" class="btn-primary">Book a Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <span class="subheading">Get In Touch</span>
+                    <h2 class="heading mb-4">Let's Create Something Beautiful Together</h2>
+                    <p class="mb-5">Whether you're planning your dream wedding or building a brand's visual identity —
+                        we'd love to hear your story. Fill in the form or reach us directly below.</p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Studio Location</h4>
+                                <p>PhotosCart 1st floor, Tushar Studio,<br>Opp Vithal Mandir Chowk, Ghatkopar
+                                    West<br>Mumbai, Maharashtra 400086</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Phone / WhatsApp</h4>
+                                <p><a href="https://wa.me/918425817322">+91 84258 17322</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:Photoscart1@gmail.com">Photoscart1@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">⏰</span>
+                            <div>
+                                <h4>Response Time</h4>
+                                <p>Within 24 hours · Mon–Sat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper fade-up delay-1">
+                    <form id="contactForm" class="contact-form" action="https://formspree.io/f/Photoscart1@gmail.com"
+                        method="POST">
+                        <!-- Redirect back to the site after submission -->
+                        <input type="hidden" name="_next" value="http://localhost:5500/#contact">
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 99999 99999">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="type">Shoot Type</label>
+                                <select id="type" name="shoot_type" required>
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="wedding">Wedding</option>
+                                    <option value="pre-wedding">Pre-Wedding</option>
+                                    <option value="brand">Brand</option>
+                                    <option value="personal">Personal Profile</option>
+                                    <option value="event">Event</option>
+                                    <option value="maternity">Maternity</option>
+                                    <option value="kids">Kids Photography</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Event Date (if applicable)</label>
+                                <input type="date" id="date" name="event_date">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="vision">Tell Us Your Vision</label>
+                            <textarea id="vision" name="vision" rows="4" required
+                                placeholder="Tell us about what you're looking for..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="source">How Did You Hear About Us?</label>
+                            <input type="text" id="source" name="referral_source"
+                                placeholder="Instagram, Google, Referral...">
+                        </div>
+
+                        <button type="submit" class="btn-primary w-100 mt-2">Send My Enquiry →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta text-center padding-y-lg">
+        <div class="container fade-up">
+            <span class="subheading">Mumbai's Storyteller Behind The Lens</span>
+            <h2 class="heading-large mb-4">Ready to Make Memories<br>Last Forever?</h2>
+            <p class="subtitle mb-5">Let's begin your story.</p>
+            <a href="#contact" class="btn-primary btn-large">Start Planning Your Shoot</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="img.jpg" alt="The Tushar Studio Logo" class="footer-logo">
+                    <p class="desc">Mumbai's premier photography and visual storytelling studio — crafting cinematic
+                        memories for couples, individuals, and brands since 2016.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="YouTube">YT</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="WhatsApp">WA</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wedding Photography</a></li>
+                        <li><a href="#services">Pre-Wedding Shoots</a></li>
+                        <li><a href="#services">Personal Shoots</a></li>
+                        <li><a href="#services">Event Photography</a></li>
+                        <li><a href="#services">Brand & Hotel Shoots</a></li>
+                        <li><a href="#services">Reels & Content</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#about">About Tushar</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Ghatkopar West, Mumbai 400086</p>
+                    <p>+91 84258 17322</p>
+                    <p>Photoscart1@gmail.com</p>
+                    <p>Instagram: @tushardigitalstudio</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tushar Digital Studio. All Rights Reserved.</p>
+                <p>Mumbai, Maharashtra · India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP for advanced animations (optional, relying mostly on Vanilla JS + CSS here) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
